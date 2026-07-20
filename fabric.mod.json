@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "namescanner",
+  "version": "1.0.0",
+  "name": "Name Scanner",
+  "description": "Scans the player list for usernames between 1 and 3 characters.",
+  "authors": [
+    "7Zuck"
+  ],
+  "contact": {
+    "homepage": "https://www.youtube.com/@7Zuck",
+    "sources": "https://github.com/7Zuck/NameScanner"
+  },
+  "license": "MIT",
+  "icon": "assets/namescanner/icon.png",
+  "environment": "client",
+
+  "entrypoints": {
+    "client": [
+      "zuck.client.NameScannerClient"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
